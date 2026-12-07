@@ -13,6 +13,7 @@ AI-powered comprehensive market analysis with automated Notion reporting.
 *Automated market analysis reports with charts, tables, and AI-generated insights published to Notion*
 
 ### Recent Reports
+- [2026-12-07](https://seunggu-kang.notion.site/2026-12-12-42f62b45fc8081498759f0418b3fb6a3)
 - [2026-11-30](https://seunggu-kang.notion.site/2026-11-5-42862b45fc8081848dcde764d58a859e)
 - [2026-11-23](https://seunggu-kang.notion.site/2026-11-42162b45fc8081f1ba72cfd966ca759b)
 - [2026-11-16](https://seunggu-kang.notion.site/2026-11-11-47-41a62b45fc8081348d45fa3da9149647)
@@ -22,12 +23,11 @@ AI-powered comprehensive market analysis with automated Notion reporting.
 - [2026-10-19](https://seunggu-kang.notion.site/2026-10-Week-3-3fe62b45fc808161a9b9c06361b2b14b)
 - [2026-10-12](https://seunggu-kang.notion.site/2026-10-Week-2-3f762b45fc80818f8e65ff1d42f5a490)
 - [2026-10-05](https://seunggu-kang.notion.site/2026-10-1-3f062b45fc8081f09231ceec13389ab1)
-- [2026-09-28](https://seunggu-kang.notion.site/2026-9-4-3e962b45fc8081aea85bdf17294a4e0b)
 
 ### Latest Indicator Heatmap
-![Indicator Heatmap](https://pub-8ab005469c4042798a7550efc290ac49.r2.dev/indicator/images/indicator_heatmap_20261130.png)
+![Indicator Heatmap](https://pub-8ab005469c4042798a7550efc290ac49.r2.dev/indicator/images/indicator_heatmap_20261207.png)
 
-*Updated: 2026-11-30*
+*Updated: 2026-12-07*
 
 ---
 
